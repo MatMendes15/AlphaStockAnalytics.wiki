@@ -1,0 +1,6 @@
+1. Percebemos que no contexto atual, com acesso fácil em tecnologias, é notório que as pessoas atualmente, entram no mundo de mercado financeiro sem conhecimento prévio, muitas vezes, investindo seu dinheiro de forma displicente em aplicações que levam risco.
+2. Com isso em mente, nós pensamos em um software que pudesse auxiliar pessoas com interesse em adentrar no mundo de investimentos, mas sem conhecimento prévio.
+3. O usuário executa o programa, que faz uma busca para identificar as dez principais bolsas do índice S&P 500.
+4. Aqueles que tem vontade de adentrar no mundo de investimentos, mas não possuem conhecimento na area, e também aqueles que querem investir em ações de menor risco.
+5. A qualidade no produto depende do índice S&P500, caso o índice aponte ações que futuramente cresçam, isso faz com que o programa atinja seu propósito. 
+6. Por trabalhar com mercado financeiro, em caso de o programa falhar ou ser mal desenvolvido, ele pode não apenas funcionar, porém, em caso de funcionar de forma errada (apontar ações de indices não positivos da bolsa NY), isso pode levar ao usuário desperdiçar dinheiro, o que seria totalmente o contrário do propósito do software.
