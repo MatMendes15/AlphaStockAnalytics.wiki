@@ -1,4 +1,4 @@
-1. Percebemos que no contexto atual, com acesso fácil em tecnologias, é notório que as pessoas atualmente, entram no mundo de mercado financeiro sem conhecimento prévio, muitas vezes, investindo seu dinheiro de forma displicente em aplicações que levam risco.
+1. Percebemos que no contexto atual, com fácil acesso em tecnologias/ferramentas de investimento, é notório que as pessoas atualmente, entram no mundo de mercado financeiro sem conhecimento prévio, muitas vezes, investindo seu dinheiro de forma displicente em aplicações que levam risco.
 2. Com isso em mente, nós pensamos em um software que pudesse auxiliar pessoas com interesse em adentrar no mundo de investimentos, mas sem conhecimento prévio.
 3. O usuário executa o programa, que faz uma busca para identificar as dez principais bolsas do índice S&P 500.
 4. Aqueles que tem vontade de adentrar no mundo de investimentos, mas não possuem conhecimento na area, e também aqueles que querem investir em ações de menor risco.
