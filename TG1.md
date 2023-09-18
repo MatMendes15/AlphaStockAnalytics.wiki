@@ -1,1 +1,1 @@
-![image](https://github.com/MatMendes15/AlphaStockAnalytics/assets/91497151/3305accb-c7a5-46bf-b2aa-cd30590b5cee)
+![image](https://github.com/MatMendes15/AlphaStockAnalytics/assets/91497151/e9f7dddc-77e5-415c-ad20-522279502978)
